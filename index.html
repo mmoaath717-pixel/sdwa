@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM AI - مساعد برمجة فايف إم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- القائمة الجانبية -->
+        <aside class="sidebar">
+            <button class="new-chat-btn" onclick="window.location.reload()">+ محادثة جديدة</button>
+            <div class="chat-history">
+                <div class="history-item active">🤖 مساعد FiveM Lua</div>
+                <div class="history-item">🛠️ إصلاح خطأ Fxmanifest</div>
+                <div class="history-item">💰 سكربت بنك QBCore</div>
+            </div>
+            <div class="sidebar-footer">تطوير ذكاء FiveM الاصطناعي</div>
+        </aside>
+
+        <!-- منطقة المحادثة الرئيسية -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <h2>FiveM Code AI v1.0</h2>
+            </header>
+            
+            <div class="messages-container" id="chatMessages">
+                <!-- رسالة الترحيب التلقائية -->
+                <div class="message ai-message">
+                    <div class="avatar">🤖</div>
+                    <div class="text">أهلاً بك في مساعد برمجة FiveM! كيف يمكنني مساعدتك اليوم في أكواد Lua، أو سكربتات ESX / QBCore؟</div>
+                </div>
+            </div>
+
+            <!-- صندوق الإدخال -->
+            <footer class="input-area">
+                <div class="input-container">
+                    <textarea id="userInput" placeholder="اسأل عن سكربت، أو الصق كود Lua لإصلاحه..."></textarea>
+                    <button id="sendBtn">إرسال</button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- تم تصحيح الاستدعاء هنا من href إلى src ليعمل الشات -->
+    <script src="script.js"></script>
+</body>
+</html>
